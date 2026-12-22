@@ -1,4 +1,4 @@
-# Нічна артилерія
+# Undershot
 
 Готові збірки гри (Releases) і її сайт: https://koala11ll1.github.io/NightArtillery-releases/
 

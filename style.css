@@ -26,6 +26,7 @@ nav b{font:400 20px Russo,Rubik,sans-serif;margin-right:auto}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#071522 20%,#071522b0 36%,#07152200 58%)}
 .hero nav,.hero .in{width:100%}
 .hero .in{margin-block:auto;padding-block:48px}
+.hero h1{font-size:clamp(50px,8.4vw,112px)}.hero .sub{font:400 clamp(22px,2.6vw,34px)/1.15 Russo,Rubik,sans-serif;margin-top:8px;color:var(--fire)}
 .hero .lead{font-size:clamp(18px,1.6vw,21px);max-width:34ch;margin:18px 0 28px}
 .hero small{display:block;margin-top:14px;font-size:15px;color:#cfdde6}
 
